@@ -7,7 +7,7 @@ import 'package:http/http.dart' as http;
 Future<Conseil> genererConseil() async {
   final client = http.Client();
   final uri = "https://api.api-ninjas.com/v1/advice";
-  final cle = "8n9iCSnjttpez72C8ixpdUBHYwyKVrDcYDSWxXAW";
+  final cle = "Tnzr8ygVdTKKIvydY6DQl4Uxn2GY7xd0f1Cd3XNg";
   final reponse = await client.get(Uri.parse(uri), headers: {"X-Api-Key": cle});
   final json =
       jsonDecode(utf8.decode(reponse.bodyBytes))
